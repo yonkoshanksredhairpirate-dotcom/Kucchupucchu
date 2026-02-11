@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Pyari Kucchupucchuu 💐</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --text-dark: #5A4A42;
+        }
+
+        body {
+            /* Soft, animated pastel gradient background to make the glass pop */
+            background: linear-gradient(-45deg, #FDF8F5, #FFD1DC, #FFDAC1, #E2C2FF);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: var(--text-dark);
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            max-width: 900px;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* --- GLASSMORPHISM STYLES --- */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 8px 32px 0 rgba(255, 209, 220, 0.3);
+        }
+
+        /* The Love Note */
+        .love-note {
+            border-radius: 24px;
+            padding: 50px 30px;
+            margin-bottom: 60px;
+        }
+
+        .love-note h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: #D4899B;
+            margin-bottom: 15px;
+            margin-top: 0;
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.5);
+        }
+
+        .love-note p {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            margin: 15px 0;
+            font-weight: 500;
+        }
+
+        .highlight {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: #B5838D;
+            display: block;
+            margin: 25px 0;
+        }
+
+        .names {
+            margin-top: 35px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: #9C6675;
+        }
+
+        /* Flower Gallery */
+        .flower-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+            padding-bottom: 60px;
+        }
+
+        .flower-card {
+            padding: 15px;
+            border-radius: 20px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .flower-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 15px 35px rgba(226, 194, 255, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            background: rgba(255, 255, 255, 0.6);
+        }
+
+        .flower-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .heart {
+            color: #FFB7B2;
+            font-size: 1.5rem;
+            animation: pulse 1.5s infinite;
+            display: inline-block;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        /* --- SCROLL ANIMATION CLASSES --- */
+        .hidden {
+            opacity: 0;
+            filter: blur(5px);
+            transform: translateY(60px) scale(0.95);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .show {
+            opacity: 1;
+            filter: blur(0);
+            transform: translateY(0) scale(1);
+        }
+
+        /* Stagger the flower animations slightly */
+        .flower-card:nth-child(1) { transition-delay: 100ms; }
+        .flower-card:nth-child(2) { transition-delay: 200ms; }
+        .flower-card:nth-child(3) { transition-delay: 300ms; }
+        .flower-card:nth-child(4) { transition-delay: 100ms; }
+        .flower-card:nth-child(5) { transition-delay: 200ms; }
+        .flower-card:nth-child(6) { transition-delay: 300ms; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="love-note glass-panel hidden">
+            <h1>A Digital Bouquet For You <span class="heart">♥</span></h1>
+            
+            <p>I miss you soo much that I have to build this small small webpage...</p>
+            <p>I never loved someone else's daughter this muchh..</p>
+            
+            <span class="highlight">Will you be my partner forever? pls!</span>
+            
+            <p>I will bee your partner and I'll mean it !!</p>
+            
+            <div class="names">
+                To: Pyari Kucchupucchuu ✨<br>
+                From: Kushagra
+            </div>
+        </div>
+
+        <div class="flower-gallery">
+            <div class="flower-card glass-panel hidden">
+                <img src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Soft pink roses">
+            </div>
+            <div class="flower-card glass-panel hidden">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Spring tulips">
+            </div>
+            <div class="flower-card glass-panel hidden">
+                <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pastel peonies">
+            </div>
+            <div class="flower-card glass-panel hidden">
+                <img src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Soft daisies">
+            </div>
+            <div class="flower-card glass-panel hidden">
+                <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wildflowers">
+            </div>
+            <div class="flower-card glass-panel hidden">
+                <img src="https://images.unsplash.com/photo-1522228115018-d838bcce5c3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cherry blossoms">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                } else {
+                    // Removes the class when it goes out of view so it animates again when scrolling back!
+                    entry.target.classList.remove('show');
+                }
+            });
+        });
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
